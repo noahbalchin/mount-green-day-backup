@@ -533,24 +533,36 @@ footer p {
     }
 }
 /* =========================================
-   IFRAMES / YOUTUBE VIDEOS
+   RESPONSIVE IFRAMES / YOUTUBE
    ========================================= */
 
 iframe {
     display: block;
 
-    width: 100%;
-    max-width: 100%;
-
-    aspect-ratio: 16 / 9;
+    width: 100% !important;
+    max-width: 100% !important;
 
     height: auto;
 
+    aspect-ratio: 16 / 9;
+
     margin: 30px auto;
 
-    border: none;
+    border: 0;
 
     border-radius: 24px;
 
     box-shadow: var(--shadow);
+}
+
+
+/* Stop anything from overflowing */
+
+.card {
+    overflow: hidden;
+}
+
+main {
+    max-width: 100%;
+    overflow: hidden;
 }
