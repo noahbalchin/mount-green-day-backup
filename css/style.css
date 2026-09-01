@@ -532,3 +532,25 @@ footer p {
         font-size: 0.75rem;
     }
 }
+/* =========================================
+   IFRAMES / YOUTUBE VIDEOS
+   ========================================= */
+
+iframe {
+    display: block;
+
+    width: 100%;
+    max-width: 100%;
+
+    aspect-ratio: 16 / 9;
+
+    height: auto;
+
+    margin: 30px auto;
+
+    border: none;
+
+    border-radius: 24px;
+
+    box-shadow: var(--shadow);
+}
